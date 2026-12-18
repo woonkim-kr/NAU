@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.wrangler/
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+
+# Local data, deployment metadata and private production instructions
+.DS_Store
+.Rhistory
+.nau-deploy-ready
+.openai/
+src/server/NAU_상담AI_시스템프롬프트.md
+src/server/backups/
